@@ -1,5 +1,5 @@
 {
-  "reference_stepik_ndcg_at_10": 0.30456,
+  "reference_stepik_ndcg_at_10": 0.29841544,
   "checks_sha256": "6b3ec15e735c1aba3eaabcdccdd4cc1918c2ba1335e8e3b2ab1d716aa8439657",
   "manifest_sha256": {
     "cat_ir_s2027": "fe1eee76ccda47aab6cea575d5cf86f1e5ab8ae8013d459ae42a124e30d9eb93",

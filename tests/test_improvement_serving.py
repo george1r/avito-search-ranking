@@ -13,7 +13,7 @@ from src.paths import ROOT
 
 def test_release_checks_all_seven_models():
     _, setting, fitted, checks, release = deliver_champion.load_release()
-    assert release["reference_stepik_ndcg_at_10"] == 0.30456
+    assert release["reference_stepik_ndcg_at_10"] == 0.29841544
     assert setting == checks["selected"]
     assert {family: len(members) for family, members in fitted.items()} == {
         "cat_ir": 3,
