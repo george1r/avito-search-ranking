@@ -1,0 +1,734 @@
+{
+  "fit_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tuning_days": [
+    2,
+    3,
+    4
+  ],
+  "selected": {
+    "family": "bag",
+    "rank_rounds": 256,
+    "point_rounds": 256,
+    "rank_weight": 0.75,
+    "yeti_rounds": 256,
+    "yeti_weight": 0.1
+  },
+  "bag": {
+    "family": "bag",
+    "rank_rounds": 256,
+    "point_rounds": 256,
+    "rank_weight": 0.75,
+    "yeti_rounds": 128,
+    "yeti_weight": 0
+  },
+  "inner_grid": [
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30224582783986514
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.30226335131611864
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.30239097947223914
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.30206990967218655
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.30145861659761247
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.3001722332368735
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30224582783986514
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.30224368615407865
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.30254188234938256
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.3023737244989438
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.3018251010804087
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.30125654324928863
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30224582783986514
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.30238126558913847
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.30260867627469984
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.302447298181836
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.3023309533372123
+    },
+    {
+      "settings": {
+        "family": "strict",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.3018817361220572
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3028566773816346
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.3030080917290749
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.30310186541689105
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.3025907645508166
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.30176178627522665
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 64,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.30086867996343586
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3028566773816346
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.3030810538966611
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.3032563044681731
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.3029702234486476
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.302607676504045
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.30203217459027865
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3028566773816346
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.05
+      },
+      "ndcg": 0.30316811258214355
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.1
+      },
+      "ndcg": 0.3033571484250545
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.2
+      },
+      "ndcg": 0.30294696152843953
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.35
+      },
+      "ndcg": 0.3030136566888439
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 256,
+        "yeti_weight": 0.5
+      },
+      "ndcg": 0.30240201411830675
+    }
+  ],
+  "bag_grid": [
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 64,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29402088648397146
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 64,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.296740155847252
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 64,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29916346021663337
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 128,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29655854862591463
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 128,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29808753488932255
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 128,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2998700144118872
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 256,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29864737334036334
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 256,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2998085940621002
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 64,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3000922273806949
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 64,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2948017909346508
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 64,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2981784983588162
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 64,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30034905311439597
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 128,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2970927782567991
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 128,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2993568763452471
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 128,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30138361143011116
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 256,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2991811418765398
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 256,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30101839030713945
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 128,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30179938709165244
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 64,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.29589204904369176
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 64,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3001267564256229
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 64,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30230382170971776
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 128,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.2980353663317421
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 128,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3006971147400906
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 128,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3026470871366677
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.25,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.299631111237386
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.5,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.30188274562120637
+    },
+    {
+      "settings": {
+        "family": "bag",
+        "rank_rounds": 256,
+        "point_rounds": 256,
+        "rank_weight": 0.75,
+        "yeti_rounds": 128,
+        "yeti_weight": 0
+      },
+      "ndcg": 0.3028566773816346
+    }
+  ],
+  "strict": {
+    "rank_rounds": 256,
+    "point_rounds": 256,
+    "rank_weight": 0.75
+  },
+  "origin": 8,
+  "protocol_sha256": "c54f75aa96e6f2d57186b03f268c07b1c15ea7d9d637a16367576b381132b408"
+}

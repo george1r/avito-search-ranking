@@ -1,0 +1,20 @@
+{
+  "forward_protocol_sha256": "afa35a216c059bbca18c5ac9a0947817d29c8ca20dbdc1bddbf517d950063eeb",
+  "model": "Pairwise logistic regression on hashed word and prefix interactions from query/title only",
+  "hash_features": 1048576,
+  "query_word_limit": 5,
+  "title_word_limit": 10,
+  "comparisons_per_candidate": 8,
+  "epochs": 4,
+  "alpha": 0.00015,
+  "learning_rate": 0.08,
+  "seed": 271,
+  "weights": [0.0, 0.025, 0.05, 0.10, 0.20, 0.35],
+  "default_weight": 0.0,
+  "diagnostic_weight": 0.05,
+  "blend": "(1-w) * forward ensemble + w * per-search z-score of text model scores, with zero text contribution for missing pairs",
+  "selection": "Choose the maximum equal-day mean official NDCG@10 on fully mature out-of-time folds, scoring the outer base settings on those folds. Exact ties choose the smaller weight.",
+  "bootstrap": {"seed": 271, "replicates": 5000},
+  "release": "Require positive selected weight and positive lower endpoints of paired 95% query bootstrap intervals on D4 versus the strict forward base, fixed default and archive. Require higher NDCG@10 than pctr on all three outer folds.",
+  "test_if_released": "Repeat tree-count, base-weight and text-weight selection as of D8 using the mature OOF folds D2-D4. Require the selected text weight to remain positive. Train on D0-D4 and pack a separate verified submission."
+}

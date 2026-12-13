@@ -1,0 +1,20 @@
+{
+  "days": [2, 3, 4],
+  "embargo_full_days": 1,
+  "confirmation_day": 4,
+  "diagnostic_day": 2,
+  "seeds": [271, 811, 2027],
+  "rounds": [64, 128, 256],
+  "rank_weights": [0.25, 0.5, 0.75],
+  "yeti_weights": [0, 0.05, 0.1, 0.2, 0.35, 0.5],
+  "yeti_loss": "YetiRank:mode=NDCG;top=10;dcg_type=Base;dcg_denominator=LogPosition",
+  "default": {"family": "bag", "rank_rounds": 128, "point_rounds": 128, "rank_weight": 0.5, "yeti_rounds": 128, "yeti_weight": 0},
+  "selection": "For each outer day use only OOF days <= outer-2. First choose bag tree prefixes and rank weight by equal-day macro NDCG. Then jointly choose strict versus bag baseline, Yeti prefix and weight by the same mature OOF days. Ties: no Yeti, strict baseline, fewer trees, smaller weight. D2/D3 use the fixed default; there is no mature OOF tuning day.",
+  "normalization": "Normalize every component and seed within each search using the original z-score implementation, then average the three seeds equally within each model family. No seed selection.",
+  "fit": "Same training rows, features and hyperparameters as the existing families. Fixed cap 256 trees, no eval_set, no early stopping. Yeti uses full positive-IDCG training groups and IR features. All labels from days <= outer-2.",
+  "bootstrap": {"replicates": 5000, "seed": 271},
+  "stress_days": [8, 9, 10, 11, 12],
+  "release_rule": "Only the policy chosen on mature earlier days is eligible for release; no choosing between outer-day diagnostics. Require D4 paired 95% lower bounds above strict baseline, fixed default and archived champion; beat pctr on all three outer days; nonnegative D4 gain versus strict base after post-stratification to each test day with full stratum support, and under full-history masking. Verify metrics by independent raw CSV SQL, candidate coverage and finite scores. Any failed check means no new submission.",
+  "official_score": {"ndcg_at_10": 0.29791329, "eligible_searches": 10466, "source": "User-reported accepted Stepik result in this conversation", "submission_sha256": "a8bcb3560f45a229e8284ba4540ef57fdb2d1320357b32ea5fd3b14b6d286725"},
+  "limitation": "D4 has already been inspected in prior research and is not an independent holdout. Query bootstrap captures sampling variation, not adaptive experiment-selection bias or day-to-day uncertainty. Test labels are unavailable; post-stratification and masking are diagnostic approximations, not estimates of hidden-test NDCG."
+}

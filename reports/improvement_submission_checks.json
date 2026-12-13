@@ -1,0 +1,43 @@
+{
+  "rows": 979632,
+  "searches": 29368,
+  "verified_positions": 287393,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "all_scores_finite": true,
+  "sample_order_exact": true,
+  "candidate_sha256": {
+    "submission.csv": "1fae416f55af4b945e0a1fe2a978e2e901600d2b0b91b983311c0c76dffc37e2",
+    "submission-top10.txt": "85180a801d48aa31058486a4b0816ee848ee18a6604fa5d2ff90dd33c41ce962"
+  },
+  "preserved_sha256": {
+    "submission.csv": "cfb73d5e1f877f59fdfe8d0dd8025a07c5b2d1a7e098e6d317ddb1b07af78fa1",
+    "submission-top10.txt": "a8bcb3560f45a229e8284ba4540ef57fdb2d1320357b32ea5fd3b14b6d286725"
+  },
+  "selected": {
+    "family": "bag",
+    "rank_rounds": 256,
+    "point_rounds": 256,
+    "rank_weight": 0.75,
+    "yeti_rounds": 256,
+    "yeti_weight": 0.1
+  },
+  "training_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_sha256": "26c6de77f7f9a3117029f6762f51dbff5dd79ce1b45469ff2b30563f687a71f6",
+  "choices_sha256": "df81c55eb501d9d3fb94300abe89ffc8a3aec86ab3fb59aa44ce3ae330041409",
+  "model_sha256": {
+    "cat_ir_s271": "be265e2589022a9d4079b82e87448aa7f16af5e301e3d5fbbedf8f0597407972",
+    "cat_ir_s811": "737e9925d91b259db74731284f8d70c89c0d056fc9cb27e052425f69e6783cb9",
+    "cat_ir_s2027": "bd00289ee35433b9630f13d094449978cf4445b7d722ccfd0fce86940656f9ac",
+    "cat_weighted_s271": "50651002f8bef4d2c7dc49662ff161d1d4c372df8c0cd8fc92d06170a74823fc",
+    "cat_weighted_s811": "260b9424fb0571c20a0353d24ea8ced1d3115fb050ed0074250e674cacf54c55",
+    "cat_weighted_s2027": "035d189240ffaa4cf761f0ec0459146a94157c216ea8597b2f2cf7ad2fa47aec",
+    "yeti_s271": "e28715268e2a601c20340cd6635a83b7ffbc29fab37a30d712be1c9f3f6460e7"
+  },
+  "serving_d4_verified": true
+}

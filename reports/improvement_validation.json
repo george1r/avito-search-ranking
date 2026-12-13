@@ -1,0 +1,228 @@
+{
+  "release": true,
+  "checks": {
+    "raw_csv_metric_verified": true,
+    "beats_pctr_all_days": true,
+    "overall_lower_bound_above_strict": true,
+    "overall_lower_bound_above_fixed_default": true,
+    "overall_lower_bound_above_archived_champion": true,
+    "test_strata_supported_nonnegative": true,
+    "history_masking_nonnegative": true
+  },
+  "folds": {
+    "2": {
+      "candidates": 618995,
+      "scored_searches": 5958,
+      "ndcg_at_10": {
+        "selected": 0.3061260497037171,
+        "bag": 0.3061260497037171,
+        "strict": 0.3063383373552749,
+        "fixed_default": 0.3063383373552749,
+        "archived_champion": 0.3087180428147602,
+        "yeti_fixed": 0.30698091811765915,
+        "pctr": 0.281074877695988
+      },
+      "predictions_sha256": "b466ca566cea25433299d0ad52fa281947501bf00087808ce6feb001cad4245e"
+    },
+    "3": {
+      "candidates": 628634,
+      "scored_searches": 5938,
+      "ndcg_at_10": {
+        "selected": 0.2949037463322894,
+        "bag": 0.2949037463322894,
+        "strict": 0.29528229241531295,
+        "fixed_default": 0.29528229241531295,
+        "archived_champion": 0.2977608551836798,
+        "yeti_fixed": 0.29549478857976624,
+        "pctr": 0.2620607044391585
+      },
+      "predictions_sha256": "12aa063923b60744e1de70f3619dabf90e0d985773ef7a5e23ea0a8494f6f43d"
+    },
+    "4": {
+      "candidates": 646811,
+      "scored_searches": 6397,
+      "ndcg_at_10": {
+        "selected": 0.3013812447994805,
+        "bag": 0.3005099996337878,
+        "strict": 0.2974611827383576,
+        "fixed_default": 0.29727632795249265,
+        "archived_champion": 0.2991011115913171,
+        "yeti_fixed": 0.29788646520582646,
+        "pctr": 0.2635636164993221
+      },
+      "predictions_sha256": "58dbd407ae12f80763960c0aa7de193ba5605499ec4c54561df7f1c8a649d43b",
+      "paired_differences": {
+        "selected_minus_strict": {
+          "delta": 0.003920062061122897,
+          "query_bootstrap_95": [
+            0.0016868262981892925,
+            0.006068408433495457
+          ]
+        },
+        "selected_minus_fixed_default": {
+          "delta": 0.0041049168469878055,
+          "query_bootstrap_95": [
+            0.0016749169659706963,
+            0.006609570565304088
+          ]
+        },
+        "selected_minus_archived_champion": {
+          "delta": 0.002280133208163415,
+          "query_bootstrap_95": [
+            0.0003298108942711642,
+            0.004319495323676641
+          ]
+        },
+        "bag_minus_strict": {
+          "delta": 0.003048816895430276,
+          "query_bootstrap_95": [
+            0.0008790314172227347,
+            0.005180576835784759
+          ]
+        },
+        "bag_minus_fixed_default": {
+          "delta": 0.0032336716812951852,
+          "query_bootstrap_95": [
+            0.0008128755792427959,
+            0.005699012633195195
+          ]
+        },
+        "bag_minus_archived_champion": {
+          "delta": 0.0014088880424707943,
+          "query_bootstrap_95": [
+            -0.0005345318804025282,
+            0.003305187201691596
+          ]
+        },
+        "yeti_fixed_minus_strict": {
+          "delta": 0.0004252824674689185,
+          "query_bootstrap_95": [
+            -0.00024633784437019736,
+            0.0011001726899991058
+          ]
+        },
+        "yeti_fixed_minus_fixed_default": {
+          "delta": 0.0006101372533338275,
+          "query_bootstrap_95": [
+            -0.001039356106442143,
+            0.002288242698039
+          ]
+        },
+        "yeti_fixed_minus_archived_champion": {
+          "delta": -0.0012146463854905635,
+          "query_bootstrap_95": [
+            -0.0026415935851189735,
+            0.00020160515254245533
+          ]
+        }
+      }
+    }
+  },
+  "stress": {
+    "poststratification": [
+      {
+        "test_day": 8,
+        "support": true,
+        "incumbent": 0.29829309457761566,
+        "candidate": 0.3022761777754978,
+        "delta": 0.0039830831978821535,
+        "effective_queries": 6268.0018228709305
+      },
+      {
+        "test_day": 9,
+        "support": true,
+        "incumbent": 0.29457506860133403,
+        "candidate": 0.29738867234597927,
+        "delta": 0.0028136037446452322,
+        "effective_queries": 3239.222695740121
+      },
+      {
+        "test_day": 10,
+        "support": true,
+        "incumbent": 0.29896632352895286,
+        "candidate": 0.30254618969534647,
+        "delta": 0.0035798661663936082,
+        "effective_queries": 1543.8014689685524
+      },
+      {
+        "test_day": 11,
+        "support": true,
+        "incumbent": 0.3015662823755527,
+        "candidate": 0.3049422962630976,
+        "delta": 0.003376013887544882,
+        "effective_queries": 1977.056969350926
+      },
+      {
+        "test_day": 12,
+        "support": true,
+        "incumbent": 0.30737059956037877,
+        "candidate": 0.31072163188374236,
+        "delta": 0.0033510323233635897,
+        "effective_queries": 987.6632376780461
+      }
+    ],
+    "full_history_masking": {
+      "strict": 0.286970773544412,
+      "selected": 0.2898705606427278,
+      "delta": 0.002899787098315809,
+      "query_bootstrap_95": [
+        0.0009028708210176627,
+        0.0048189726468939615
+      ]
+    }
+  },
+  "raw_csv_verification": {
+    "2": {
+      "matched_candidates": 618995,
+      "scored_searches": 5958,
+      "ndcg_at_10": {
+        "selected": 0.30612604970371693,
+        "bag": 0.30612604970371693,
+        "strict": 0.3063383373552746,
+        "fixed_default": 0.3063383373552746,
+        "archived_champion": 0.3087180428147601,
+        "yeti_fixed": 0.30698091811765904,
+        "pctr": 0.28107487769598755
+      }
+    },
+    "3": {
+      "matched_candidates": 628634,
+      "scored_searches": 5938,
+      "ndcg_at_10": {
+        "selected": 0.2949037463322891,
+        "bag": 0.2949037463322891,
+        "strict": 0.2952822924153128,
+        "fixed_default": 0.2952822924153128,
+        "archived_champion": 0.2977608551836797,
+        "yeti_fixed": 0.2954947885797662,
+        "pctr": 0.26206070443915824
+      }
+    },
+    "4": {
+      "matched_candidates": 646811,
+      "scored_searches": 6397,
+      "ndcg_at_10": {
+        "selected": 0.30138124479948086,
+        "bag": 0.30050999963378805,
+        "strict": 0.2974611827383574,
+        "fixed_default": 0.29727632795249265,
+        "archived_champion": 0.299101111591317,
+        "yeti_fixed": 0.2978864652058264,
+        "pctr": 0.2635636164993218
+      }
+    }
+  },
+  "official_score": {
+    "ndcg_at_10": 0.29791329,
+    "eligible_searches": 10466,
+    "source": "User-reported accepted Stepik result in this conversation",
+    "submission_sha256": "a8bcb3560f45a229e8284ba4540ef57fdb2d1320357b32ea5fd3b14b6d286725"
+  },
+  "protocol_sha256": "c54f75aa96e6f2d57186b03f268c07b1c15ea7d9d637a16367576b381132b408",
+  "choices_sha256": "a4cf7285fab28eae6e3fa0b372a5059b38316fde2ed1c7c3ad9db216958db15f",
+  "preserved_submission_sha256": {
+    "submission.csv": "cfb73d5e1f877f59fdfe8d0dd8025a07c5b2d1a7e098e6d317ddb1b07af78fa1",
+    "submission-top10.txt": "a8bcb3560f45a229e8284ba4540ef57fdb2d1320357b32ea5fd3b14b6d286725"
+  },
+  "limitation": "D4 has already been inspected in prior research and is not an independent holdout. Query bootstrap captures sampling variation, not adaptive experiment-selection bias or day-to-day uncertainty. Test labels are unavailable; post-stratification and masking are diagnostic approximations, not estimates of hidden-test NDCG."
+}

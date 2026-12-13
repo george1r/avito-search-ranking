@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.env
+.env.*
+data/
+replay/
+artifacts/predictions/
+artifacts/models/*
+!artifacts/models/improvement/
+artifacts/models/improvement/*
+!artifacts/models/improvement/d8/
+submissions/**/*.csv

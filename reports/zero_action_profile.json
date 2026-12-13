@@ -1,0 +1,488 @@
+{
+  "fit_day": 2,
+  "evaluation_day": 4,
+  "exploratory": true,
+  "released": false,
+  "history": {
+    "2": {
+      "searches": 20258,
+      "rows": 696351,
+      "zero_action_searches": 13681,
+      "zero_action_rows": 475120
+    },
+    "4": {
+      "searches": 57655,
+      "rows": 1965827,
+      "zero_action_searches": 38698,
+      "zero_action_rows": 1329776
+    }
+  },
+  "summary": {
+    "champion": {
+      "searches": 19084,
+      "query_clusters": 6913,
+      "active": 6397,
+      "champion_single_miss": 1659,
+      "champion_single_hit": 1756,
+      "single_miss_recovered": 0,
+      "single_hit_lost": 0,
+      "top10_changed": 0,
+      "top10_membership_changed": 0,
+      "top10_insertions": 0,
+      "ndcg10": 0.3013812447994805,
+      "zero_active_fraction": 0.3601688291386587,
+      "recall10_macro": 0.49275635029538517,
+      "top1_hit_rate": 0.1594497420665937,
+      "single_miss_recovered_fraction": 0.0,
+      "single_hit_lost_fraction": 0.0,
+      "top10_changed_fraction": 0.0,
+      "top10_active_changed_fraction": 0.0,
+      "top10_membership_changed_fraction": 0.0,
+      "mean_top10_insertions": 0.0,
+      "outsider_hit1_on_single_misses": 0.06690777576853527
+    },
+    "common": {
+      "searches": 19084,
+      "query_clusters": 6913,
+      "active": 6397,
+      "champion_single_miss": 1659,
+      "champion_single_hit": 1756,
+      "single_miss_recovered": 17,
+      "single_hit_lost": 15,
+      "top10_changed": 8979,
+      "top10_membership_changed": 2395,
+      "top10_insertions": 2407,
+      "ndcg10": 0.30094606732332635,
+      "zero_active_fraction": 0.3586055963733,
+      "recall10_macro": 0.4934515546446461,
+      "top1_hit_rate": 0.15819915585430672,
+      "single_miss_recovered_fraction": 0.010247136829415311,
+      "single_hit_lost_fraction": 0.008542141230068337,
+      "top10_changed_fraction": 0.4704988472018445,
+      "top10_active_changed_fraction": 0.47334688135063313,
+      "top10_membership_changed_fraction": 0.12549779920352128,
+      "mean_top10_insertions": 0.12612659819744287,
+      "outsider_hit1_on_single_misses": 0.06389391199517781
+    },
+    "all": {
+      "searches": 19084,
+      "query_clusters": 6913,
+      "active": 6397,
+      "champion_single_miss": 1659,
+      "champion_single_hit": 1756,
+      "single_miss_recovered": 13,
+      "single_hit_lost": 14,
+      "top10_changed": 8822,
+      "top10_membership_changed": 2599,
+      "top10_insertions": 2616,
+      "ndcg10": 0.30077833652282626,
+      "zero_active_fraction": 0.359856182585587,
+      "recall10_macro": 0.4922094049266483,
+      "top1_hit_rate": 0.15835547913084258,
+      "single_miss_recovered_fraction": 0.007836045810729355,
+      "single_hit_lost_fraction": 0.007972665148063782,
+      "top10_changed_fraction": 0.4622720603647034,
+      "top10_active_changed_fraction": 0.4594341097389401,
+      "top10_membership_changed_fraction": 0.13618738210018863,
+      "mean_top10_insertions": 0.13707818067491093,
+      "outsider_hit1_on_single_misses": 0.0644966847498493
+    },
+    "zero_action": {
+      "searches": 19084,
+      "query_clusters": 6913,
+      "active": 6397,
+      "champion_single_miss": 1659,
+      "champion_single_hit": 1756,
+      "single_miss_recovered": 14,
+      "single_hit_lost": 14,
+      "top10_changed": 8628,
+      "top10_membership_changed": 2507,
+      "top10_insertions": 2519,
+      "ndcg10": 0.3007269776693275,
+      "zero_active_fraction": 0.36001250586212286,
+      "recall10_macro": 0.4924866926433607,
+      "top1_hit_rate": 0.15851180240737847,
+      "single_miss_recovered_fraction": 0.008438818565400843,
+      "single_hit_lost_fraction": 0.007972665148063782,
+      "top10_changed_fraction": 0.4521064766296374,
+      "top10_active_changed_fraction": 0.46209160544005,
+      "top10_membership_changed_fraction": 0.1313665898134563,
+      "mean_top10_insertions": 0.1319953888073779,
+      "outsider_hit1_on_single_misses": 0.06630500301386377
+    }
+  },
+  "paired_intervals": {
+    "common_vs_champion": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000435177476154,
+        "query_low_95": -0.001429689507063,
+        "query_high_95": 0.000601631670786,
+        "query_low_98_3333": -0.001721122238435,
+        "query_high_98_3333": 0.000849159920516
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": 0.000695204349261,
+        "query_low_95": -0.001238763040025,
+        "query_high_95": 0.00266856802483,
+        "query_low_98_3333": -0.001598816420315,
+        "query_high_98_3333": 0.003218125015227
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.001563232765359,
+        "query_low_95": -0.003937690031664,
+        "query_high_95": 0.000779693695845,
+        "query_low_98_3333": -0.004373656026073,
+        "query_high_98_3333": 0.001227513564944
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.010247136829415,
+        "query_low_95": 0.005878894767784,
+        "query_high_95": 0.015414429610735,
+        "query_low_98_3333": 0.005114524756549,
+        "query_high_98_3333": 0.016592504955483
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": 0.008542141230068,
+        "query_low_95": 0.004501969611705,
+        "query_high_95": 0.013135538875744,
+        "query_low_98_3333": 0.003867332249072,
+        "query_high_98_3333": 0.014108637581568
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": -0.003013863773357,
+        "query_low_95": -0.009351766793248,
+        "query_high_95": 0.003061990239651,
+        "query_low_98_3333": -0.011229662912089,
+        "query_high_98_3333": 0.004519966087241
+      }
+    ],
+    "all_vs_champion": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000602908276654,
+        "query_low_95": -0.001573194506852,
+        "query_high_95": 0.000389104546175,
+        "query_low_98_3333": -0.001776894778961,
+        "query_high_98_3333": 0.000582086685674
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000546945368737,
+        "query_low_95": -0.002481668163843,
+        "query_high_95": 0.001272201865882,
+        "query_low_98_3333": -0.002888385798059,
+        "query_high_98_3333": 0.001689817816281
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000312646553072,
+        "query_low_95": -0.002586560715312,
+        "query_high_95": 0.002022575628674,
+        "query_low_98_3333": -0.003016685395171,
+        "query_high_98_3333": 0.002540539587055
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.007836045810729,
+        "query_low_95": 0.0040160066873,
+        "query_high_95": 0.012173411219809,
+        "query_low_98_3333": 0.003146583689372,
+        "query_high_98_3333": 0.0132851056007
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": 0.007972665148064,
+        "query_low_95": 0.003999942889777,
+        "query_high_95": 0.012408697754096,
+        "query_low_98_3333": 0.003366987630401,
+        "query_high_98_3333": 0.013357146925235
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": -0.002411091018686,
+        "query_low_95": -0.008839248854673,
+        "query_high_95": 0.00368195147555,
+        "query_low_98_3333": -0.01017994659719,
+        "query_high_98_3333": 0.00525747484249
+      }
+    ],
+    "all_vs_common": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.0001677308005,
+        "query_low_95": -0.00109913355858,
+        "query_high_95": 0.000764070435677,
+        "query_low_98_3333": -0.001343373540307,
+        "query_high_98_3333": 0.000938110257545
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.001242149717998,
+        "query_low_95": -0.002923875385102,
+        "query_high_95": 0.000327020768778,
+        "query_low_98_3333": -0.003256256470907,
+        "query_high_98_3333": 0.000679906702067
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": 0.001250586212287,
+        "query_low_95": -0.000766665432891,
+        "query_high_95": 0.003162630429128,
+        "query_low_98_3333": -0.001101328811285,
+        "query_high_98_3333": 0.003618087316949
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": -0.002411091018686,
+        "query_low_95": -0.00639647214204,
+        "query_high_95": 0.001209976351537,
+        "query_low_98_3333": -0.007326915133607,
+        "query_high_98_3333": 0.00186221668231
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": -0.000569476082005,
+        "query_low_95": -0.003955307558302,
+        "query_high_95": 0.00282669610584,
+        "query_low_98_3333": -0.004563779597917,
+        "query_high_98_3333": 0.003416872716417
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.000602772754671,
+        "query_low_95": -0.005332547915878,
+        "query_high_95": 0.00611620795107,
+        "query_low_98_3333": -0.006646693521316,
+        "query_high_98_3333": 0.007304010527472
+      }
+    ],
+    "zero_action_vs_champion": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000654267130153,
+        "query_low_95": -0.001569231230658,
+        "query_high_95": 0.000312209377394,
+        "query_low_98_3333": -0.001798373273136,
+        "query_high_98_3333": 0.000479816231004
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000269657652024,
+        "query_low_95": -0.00214835253992,
+        "query_high_95": 0.00157011015749,
+        "query_low_98_3333": -0.002586613347486,
+        "query_high_98_3333": 0.001972966595773
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000156323276536,
+        "query_low_95": -0.002351505355277,
+        "query_high_95": 0.002027567385523,
+        "query_low_98_3333": -0.002878173329069,
+        "query_high_98_3333": 0.002524285503825
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.008438818565401,
+        "query_low_95": 0.004307230392157,
+        "query_high_95": 0.012881887221596,
+        "query_low_98_3333": 0.003625377643505,
+        "query_high_98_3333": 0.014039640760111
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": 0.007972665148064,
+        "query_low_95": 0.004083539668536,
+        "query_high_95": 0.0125284738041,
+        "query_low_98_3333": 0.003380218353403,
+        "query_high_98_3333": 0.013430562099833
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": -0.000602772754671,
+        "query_low_95": -0.007541005043628,
+        "query_high_95": 0.006094276863701,
+        "query_low_98_3333": -0.009203331346636,
+        "query_high_98_3333": 0.00763362827845
+      }
+    ],
+    "zero_action_vs_common": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000219089653999,
+        "query_low_95": -0.001155495171925,
+        "query_high_95": 0.000688216203277,
+        "query_low_98_3333": -0.00133950843088,
+        "query_high_98_3333": 0.000900342371003
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -0.000964862001285,
+        "query_low_95": -0.002629822840497,
+        "query_high_95": 0.000624128292212,
+        "query_low_98_3333": -0.00305577670344,
+        "query_high_98_3333": 0.000951029068045
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": 0.001406909488823,
+        "query_low_95": -0.00061698444352,
+        "query_high_95": 0.003377353457882,
+        "query_low_98_3333": -0.001085798841377,
+        "query_high_98_3333": 0.003730203158724
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": -0.001808318264014,
+        "query_low_95": -0.005080013371015,
+        "query_high_95": 0.001196190144858,
+        "query_low_98_3333": -0.005985538517286,
+        "query_high_98_3333": 0.001823763841471
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": -0.000569476082005,
+        "query_low_95": -0.004423009166256,
+        "query_high_95": 0.003478513650152,
+        "query_low_98_3333": -0.005208383626239,
+        "query_high_98_3333": 0.004525166191833
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.002411091018686,
+        "query_low_95": -0.004229799272876,
+        "query_high_95": 0.009015051200565,
+        "query_low_98_3333": -0.005672809315251,
+        "query_high_98_3333": 0.010760905904867
+      }
+    ],
+    "zero_action_vs_all": [
+      {
+        "metric": "ndcg10",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": -5.1358853499e-05,
+        "query_low_95": -0.000796962260216,
+        "query_high_95": 0.00071836218115,
+        "query_low_98_3333": -0.000983410148209,
+        "query_high_98_3333": 0.000873788679341
+      },
+      {
+        "metric": "recall10_macro",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": 0.000277287716712,
+        "query_low_95": -0.001183330985104,
+        "query_high_95": 0.001650743926339,
+        "query_low_98_3333": -0.001534334925871,
+        "query_high_98_3333": 0.002028178132988
+      },
+      {
+        "metric": "zero_active_fraction",
+        "searches": 6397,
+        "query_clusters": 3227,
+        "estimate": 0.000156323276536,
+        "query_low_95": -0.001570160743223,
+        "query_high_95": 0.001837130717473,
+        "query_low_98_3333": -0.001987509393396,
+        "query_high_98_3333": 0.002314916562286
+      },
+      {
+        "metric": "single_miss_recovered_fraction",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.000602772754671,
+        "query_low_95": -0.002967846519823,
+        "query_high_95": 0.004244996967859,
+        "query_low_98_3333": -0.00403038731684,
+        "query_high_98_3333": 0.005229517722255
+      },
+      {
+        "metric": "single_hit_lost_fraction",
+        "searches": 1756,
+        "query_clusters": 1320,
+        "estimate": 0.0,
+        "query_low_95": -0.003313224126894,
+        "query_high_95": 0.003359651008027,
+        "query_low_98_3333": -0.003984101580383,
+        "query_high_98_3333": 0.004122639266474
+      },
+      {
+        "metric": "outsider_hit1_on_single_misses",
+        "searches": 1659,
+        "query_clusters": 1186,
+        "estimate": 0.001808318264014,
+        "query_low_95": -0.003035868817047,
+        "query_high_95": 0.006723819190537,
+        "query_low_98_3333": -0.003841229193342,
+        "query_high_98_3333": 0.00781265687751
+      }
+    ]
+  }
+}

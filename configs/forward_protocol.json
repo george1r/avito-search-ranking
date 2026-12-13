@@ -1,0 +1,18 @@
+{
+  "days": [2, 3, 4],
+  "first_fitted_validation_day": 2,
+  "embargo_full_days": 1,
+  "rank_model": "cat_ir",
+  "point_model": "cat_weighted",
+  "seed": 271,
+  "rounds_grid": [64, 128, 256],
+  "rank_weight_grid": [0.25, 0.5, 0.75],
+  "default": {"rank_rounds": 128, "point_rounds": 128, "rank_weight": 0.5},
+  "normalization": "z-score within search as in the submitted ensemble",
+  "selection": "max equal-day mean official NDCG@10 on available out-of-time folds with complete labels; tie: fewer total trees, then closer to equal weights, then fewer rank trees, then smaller rank weight",
+  "confirmation_day": 4,
+  "paired_bootstrap_samples": 5000,
+  "paired_bootstrap_seed": 271,
+  "release_rule": "On day 4 both lower bounds of the 95% paired search-level intervals (versus the fixed default and versus the archived champion) must exceed zero, and the forward policy must beat pctr on each fitted outer fold.",
+  "interpretation": "Historical replay for two existing model families. Day 4 has already been inspected in earlier experiments. Only day 4 has a mature out-of-time tuning fold. The archived champion is a retrospective benchmark, never a source of tuning settings."
+}
