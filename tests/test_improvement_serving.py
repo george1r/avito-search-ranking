@@ -1,11 +1,36 @@
-"""Preserve packed-order semantics and constrain reuse of the pre-mask-fix caches."""
+"""Check the frozen release, packed order and temporal cache compatibility."""
 import json
+from shutil import copytree
 
 import pandas as pd
+import pytest
 
+from src import deliver_champion
 from src.improvement_models import compatible_recipe
 from src.improvement_submission import compare_top10
 from src.paths import ROOT
+
+
+def test_release_checks_all_seven_models():
+    _, setting, fitted, checks, release = deliver_champion.load_release()
+    assert release["reference_stepik_ndcg_at_10"] == 0.30456
+    assert setting == checks["selected"]
+    assert {family: len(members) for family, members in fitted.items()} == {
+        "cat_ir": 3,
+        "cat_weighted": 3,
+        "yeti": 1,
+    }
+
+
+def test_release_rejects_changed_feature_manifest(tmp_path, monkeypatch):
+    bank = copytree(deliver_champion.BANK, tmp_path / "models")
+    monkeypatch.setattr(deliver_champion, "BANK", bank)
+    manifest = bank / "d8" / "cat_ir_s271" / "manifest.json"
+    data = json.loads(manifest.read_text())
+    data["columns"][0], data["columns"][1] = data["columns"][1], data["columns"][0]
+    manifest.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="SHA-256 mismatch.*cat_ir_s271"):
+        deliver_champion.load_release()
 
 
 def test_churn_counts_order_and_membership_separately_with_lexical_ties():

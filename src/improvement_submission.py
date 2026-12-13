@@ -56,28 +56,39 @@ def active_models(origin, setting, protocol):
 
 
 def predict_day(day, setting, protocol, fitted):
+    """Score a complete day with the same feature order and z-scores as validation."""
     keys = load_day(day, KEY)
-    values = {}
+    family_scores = {}
     for family, members in fitted.items():
-        first = members[0][1]
-        data = load_day(day, KEY + first["columns"])
+        reference_manifest = members[0][1]
+        columns = reference_manifest["columns"]
+        levels = reference_manifest["levels"]
+        data = load_day(day, KEY + columns)
         if not data[KEY].equals(keys):
             raise ValueError("Feature-to-candidate alignment changed")
-        x = cat_matrix(encode_categories(data[first["columns"]].astype("float32"), first["levels"]), first["levels"])
+        encoded = encode_categories(data[columns].astype("float32"), levels)
+        features = cat_matrix(encoded, levels)
         del data
-        predictions = []
-        for directory, cfg in members:
-            if cfg["columns"] != first["columns"] or cfg["levels"] != first["levels"]:
-                raise ValueError("Member feature encodings differ")
-            cls = CatBoostRegressor if family == "cat_weighted" else CatBoostRanker
-            model = cls().load_model(str(directory / cfg["model"]))
-            predictions.append(np.column_stack([
-                normalize(model.predict(x, ntree_end=r, thread_count=4), keys.search_id, "z")
-                for r in protocol["rounds"]]))
-        prefix = "bag_" if setting["family"] == "bag" and family != "yeti" else ""
-        values[prefix + family] = np.mean(predictions, axis=0)
-        del x, predictions
-    result = keys.assign(score=score(values, setting, protocol))
+        del encoded
+
+        model_class = CatBoostRegressor if family == "cat_weighted" else CatBoostRanker
+        seed_scores = []
+        for directory, manifest in members:
+            if manifest["columns"] != columns or manifest["levels"] != levels:
+                raise ValueError(f"Feature encodings differ within {family}: {directory}")
+            model = model_class().load_model(str(directory / manifest["model"]))
+            standardized = []
+            for rounds in protocol["rounds"]:
+                prediction = model.predict(features, ntree_end=rounds, thread_count=4)
+                standardized.append(normalize(prediction, keys.search_id, "z"))
+            seed_scores.append(np.column_stack(standardized))
+
+        bagged = setting["family"] == "bag" and family != "yeti"
+        score_key = f"bag_{family}" if bagged else family
+        family_scores[score_key] = np.mean(seed_scores, axis=0)
+        del features, seed_scores
+
+    result = keys.assign(score=score(family_scores, setting, protocol))
     if result.duplicated(KEY).any() or not np.isfinite(result.score).all():
         raise ValueError("Invalid ranking")
     return result

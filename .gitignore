@@ -6,9 +6,13 @@ __pycache__/
 .env.*
 data/
 replay/
-artifacts/predictions/
-artifacts/models/*
+artifacts/**
+!artifacts/models/
 !artifacts/models/improvement/
-artifacts/models/improvement/*
 !artifacts/models/improvement/d8/
-submissions/**/*.csv
+!artifacts/models/improvement/d8/*/
+!artifacts/models/improvement/d8/*/manifest.json
+!artifacts/models/improvement/d8/*/model.cbm
+submissions/**
+!submissions/improvement/
+!submissions/improvement/submission-top10.txt

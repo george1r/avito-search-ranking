@@ -1,0 +1,13 @@
+{
+  "reference_stepik_ndcg_at_10": 0.30456,
+  "checks_sha256": "6b3ec15e735c1aba3eaabcdccdd4cc1918c2ba1335e8e3b2ab1d716aa8439657",
+  "manifest_sha256": {
+    "cat_ir_s2027": "fe1eee76ccda47aab6cea575d5cf86f1e5ab8ae8013d459ae42a124e30d9eb93",
+    "cat_ir_s271": "ceebc388fcb06fb267124d4a5e245c87b330eb9d3934159d2c15f67b063f567a",
+    "cat_ir_s811": "038edc23a1f7592b1121ff182896ebbd36712c395f0e790166cdba90bd452f28",
+    "cat_weighted_s2027": "2f9dc65aba2c7b07dd7a80bfd731c003292a029a4c71d56ef145bf3e83b34576",
+    "cat_weighted_s271": "5dbf07b0e0640da6f7086b7e65724cf11c07a5631846ba4cc07946fb08e89d9a",
+    "cat_weighted_s811": "d74979306827d7aee976bc5ddfd8237535714971f8e7bde4fc0f55a5417c26dd",
+    "yeti_s271": "ce9914a1b78c377b914ed20d5eb435f66f5a5124385b05c04350b85cbdb59b07"
+  }
+}

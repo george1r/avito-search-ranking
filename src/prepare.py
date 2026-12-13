@@ -1,28 +1,56 @@
-"""Lossless columnar copy and ordered, day-local candidate tables."""
+"""Copy the organizer CSV files to Parquet partitions by search day."""
+from contextlib import closing
+
 from src.paths import CACHE, RAW, connect, sqlpath
 
+CANDIDATE_TYPES = "{'search_id':'VARCHAR','item_id':'VARCHAR','query':'VARCHAR','title':'VARCHAR'}"
+
+
 def prepare():
-    db = connect()
-    for part in ("train", "test"):
-        source = sqlpath(RAW / f"{part}.csv.gz")
-        dest = CACHE / part
-        dest.mkdir(exist_ok=True)
-        typ = "{'search_id':'VARCHAR','item_id':'VARCHAR','query':'VARCHAR','title':'VARCHAR'}"
-        # Files are not needed in original order: all predictions join on both keys.
-        if not (dest / "_ready").exists():
-            db.execute(f"""COPY (SELECT * FROM read_csv({source}, types={typ}, parallel=false))
-                          TO {sqlpath(dest)} (FORMAT PARQUET, PARTITION_BY(day), OVERWRITE_OR_IGNORE true)""")
-            (dest / "_ready").touch()
-        files = sqlpath(dest / "day=*/*.parquet")
-        print(part, db.execute(f"""SELECT day, count(*), count(distinct search_id)
-              FROM read_parquet({files}) GROUP BY day ORDER BY day""").fetchall(), flush=True)
-        bad = db.execute(f"""SELECT EXISTS (SELECT 1 FROM read_parquet({files})
-                             GROUP BY search_id HAVING min(day)<>max(day))""").fetchone()[0]
-        if bad:
-            raise ValueError("A search crosses day boundaries")
-    train, test = [sqlpath(CACHE / p / "day=*/*.parquet") for p in ("train","test")]
-    assert not db.execute(f"""SELECT EXISTS (SELECT search_id FROM read_parquet({train})
-        INTERSECT SELECT search_id FROM read_parquet({test}))""").fetchone()[0]
+    partitions = {}
+    with closing(connect()) as db:
+        for split in ("train", "test"):
+            raw_csv = sqlpath(RAW / f"{split}.csv.gz")
+            destination = CACHE / split
+            destination.mkdir(exist_ok=True)
+            ready = destination / "_ready"
+
+            # Predictions join on both candidate keys, so CSV row order is irrelevant here.
+            if not ready.exists():
+                db.execute(f"""
+                    COPY (
+                        SELECT * FROM read_csv({raw_csv}, types={CANDIDATE_TYPES}, parallel=false)
+                    ) TO {sqlpath(destination)}
+                    (FORMAT PARQUET, PARTITION_BY(day), OVERWRITE_OR_IGNORE true)
+                """)
+
+            files = sqlpath(destination / "day=*/*.parquet")
+            partitions[split] = files
+            crosses_days = db.execute(f"""
+                SELECT EXISTS (
+                    SELECT 1 FROM read_parquet({files}) GROUP BY search_id HAVING min(day) <> max(day)
+                )
+            """).fetchone()[0]
+            if crosses_days:
+                raise ValueError(f"A search crosses day boundaries in {split}")
+            if not ready.exists():
+                ready.touch()
+            counts = db.execute(f"""
+                SELECT day, count(*), count(DISTINCT search_id)
+                FROM read_parquet({files}) GROUP BY day ORDER BY day
+            """).fetchall()
+            print(split, counts, flush=True)
+
+        overlaps = db.execute(f"""
+            SELECT EXISTS (
+                SELECT search_id FROM read_parquet({partitions["train"]})
+                INTERSECT
+                SELECT search_id FROM read_parquet({partitions["test"]})
+            )
+        """).fetchone()[0]
+        if overlaps:
+            raise ValueError("A search is present in both train and test")
+
 
 if __name__ == "__main__":
     prepare()
